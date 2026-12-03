@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Product Card Layout</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            padding: 30px;
+        }
+
+        .card {
+            background-color: white;
+            width: 250px;
+            height: 350px;
+            padding: 20px;
+            margin: 10px;
+            border: 2px solid black;
+            border-radius: 10px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .card h2 {
+            color: blue;
+        }
+
+        .price {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkblue;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Our Products</h1>
+
+    <div class="container">
+
+        <div class="card">
+
+            <img src="laptop.jpg" alt="Laptop">
+
+            <h2>Laptop</h2>
+
+            <p>High performance laptop.</p>
+
+            <p class="price">₹50,000</p>
+
+            <button>Buy Now</button>
+
+        </div>
+
+        <div class="card">
+
+            <img src="mobile.jpg" alt="Mobile">
+
+            <h2>Mobile</h2>
+
+            <p>Latest smartphone.</p>
+
+            <p class="price">₹20,000</p>
+
+            <button>Buy Now</button>
+
+        </div>
+
+        <div class="card">
+
+            <img src="headphone.jpg" alt="Headphones">
+
+            <h2>Headphones</h2>
+
+            <p>Wireless headphones.</p>
+
+            <p class="price">₹2,000</p>
+
+            <button>Buy Now</button>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
