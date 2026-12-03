@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Transitions</title>
+
+    <style>
+        .box {
+            width: 150px;
+            height: 100px;
+            background-color: blue;
+            color: white;
+            text-align: center;
+            line-height: 100px;
+
+            transition: all 1s ease;
+        }
+
+        .box:hover {
+            width: 250px;
+            background-color: red;
+            transform: rotate(10deg);
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Transition Example</h1>
+
+    <div class="box">
+        Hover Me
+    </div>
+
+</body>
+</html>
