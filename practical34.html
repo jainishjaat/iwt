@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>CSS Selectors</title>
+
+    <style>
+
+        /* Element Selector */
+
+        h1 {
+            color: blue;
+            text-align: center;
+        }
+
+        /* Class Selector */
+
+        .student {
+            background-color: lightblue;
+            padding: 20px;
+        }
+
+        /* ID Selector */
+
+        #name {
+            color: red;
+            font-size: 25px;
+        }
+
+        /* Attribute Selector */
+
+        input[type="text"] {
+            border: 2px solid green;
+            padding: 10px;
+        }
+
+        /* Group Selector */
+
+        h2, h3 {
+            color: purple;
+        }
+
+        /* Descendant Selector */
+
+        .student p {
+            font-size: 18px;
+        }
+
+        /* Child Selector */
+
+        .student > h2 {
+            text-decoration: underline;
+        }
+
+        /* Combined Selector */
+
+        p.highlight {
+            background-color: yellow;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Student Profile</h1>
+
+    <div class="student">
+
+        <h2>Personal Information</h2>
+
+        <h3 id="name">Rahul Sharma</h3>
+
+        <p>Course: B.Tech CSE</p>
+
+        <p class="highlight">
+            Semester: First
+        </p>
+
+    </div>
+
+    <h2>Contact Information</h2>
+
+    <input type="text" placeholder="Enter your name">
+
+</body>
+
+</html>
