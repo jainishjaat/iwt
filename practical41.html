@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>CSS Animation</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .box {
+
+            width: 100px;
+
+            height: 100px;
+
+            background-color: red;
+
+            position: relative;
+
+            animation: movebox 4s infinite;
+
+        }
+
+        @keyframes movebox {
+
+            0% {
+                left: 0;
+                background-color: red;
+            }
+
+            25% {
+                left: 150px;
+                background-color: blue;
+            }
+
+            50% {
+                left: 300px;
+                background-color: green;
+            }
+
+            75% {
+                left: 150px;
+                background-color: yellow;
+            }
+
+            100% {
+                left: 0;
+                background-color: red;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>CSS Keyframe Animation</h1>
+
+    <div class="box"></div>
+
+</body>
+
+</html>
