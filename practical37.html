@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Responsive News Portal</title>
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        nav {
+            background-color: black;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 1rem;
+        }
+
+        nav a:hover {
+            background-color: gray;
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+            padding: 2%;
+        }
+
+        .main {
+            flex: 3;
+            background-color: white;
+            padding: 2%;
+        }
+
+        .sidebar {
+            flex: 1;
+            background-color: lightblue;
+            padding: 2%;
+        }
+
+        .news {
+            border-bottom: 1px solid gray;
+            padding: 15px;
+        }
+
+        .news img {
+            width: 100%;
+            max-height: 250px;
+            object-fit: cover;
+        }
+
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+        }
+
+        /* Tablet View */
+
+        @media(max-width:768px) {
+
+            .container {
+                flex-direction: column;
+            }
+
+        }
+
+        /* Mobile View */
+
+        @media(max-width:480px) {
+
+            header {
+                font-size: 0.8rem;
+            }
+
+            nav {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .container {
+                padding: 3%;
+            }
+
+            .main, .sidebar {
+                width: 100%;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>DAILY NEWS</h1>
+
+        <p>Your Daily Source of Information</p>
+
+    </header>
+
+    <nav>
+
+        <a href="#">Home</a>
+
+        <a href="#">National</a>
+
+        <a href="#">International</a>
+
+        <a href="#">Sports</a>
+
+        <a href="#">Technology</a>
+
+    </nav>
+
+    <div class="container">
+
+        <main class="main">
+
+            <h2>Latest News</h2>
+
+            <article class="news">
+
+                <h3>Technology News</h3>
+
+                <img src="technology.jpg" alt="Technology">
+
+                <p>
+                    Latest developments in technology
+                    and innovation.
+                </p>
+
+            </article>
+
+            <article class="news">
+
+                <h3>Sports News</h3>
+
+                <img src="sports.jpg" alt="Sports">
+
+                <p>
+                    Get the latest sports updates
+                    and match information.
+                </p>
+
+            </article>
+
+            <article class="news">
+
+                <h3>Education News</h3>
+
+                <p>
+                    Latest updates about education
+                    and examinations.
+                </p>
+
+            </article>
+
+        </main>
+
+        <aside class="sidebar">
+
+            <h2>Trending News</h2>
+
+            <ul>
+
+                <li>Technology Updates</li>
+
+                <li>Sports Highlights</li>
+
+                <li>Education Updates</li>
+
+                <li>World News</li>
+
+            </ul>
+
+        </aside>
+
+    </div>
+
+    <footer>
+
+        <p>© 2026 Daily News Portal</p>
+
+    </footer>
+
+</body>
+
+</html>
