@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Pseudo-elements</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 700px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .box {
+            background-color: lightblue;
+            padding: 20px;
+        }
+
+        .tip::before {
+            content: "TIP: ";
+            color: red;
+            font-weight: bold;
+        }
+
+        .tip::after {
+            content: " ★";
+            color: green;
+        }
+
+        p::first-letter {
+            font-size: 30px;
+            color: blue;
+            font-weight: bold;
+        }
+
+        .text::first-line {
+            color: red;
+            font-weight: bold;
+        }
+
+        ::selection {
+            background-color: yellow;
+            color: black;
+        }
+
+        li::marker {
+            color: red;
+        }
+
+        input::placeholder {
+            color: blue;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Pseudo-elements</h1>
+
+    <div class="box">
+        <h2>Before and After</h2>
+        <p class="tip">Always complete your homework.</p>
+    </div>
+
+    <h2>First Letter</h2>
+    <p>This is an example of first letter styling.</p>
+
+    <h2>First Line</h2>
+    <p class="text">
+        CSS is used to style HTML elements.
+        It makes websites attractive and responsive.
+    </p>
+
+    <h2>Marker</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+
+    <h2>Placeholder</h2>
+    <input type="text" placeholder="Enter your name">
+
+</body>
+</html>
