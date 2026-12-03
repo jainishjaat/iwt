@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Animation</title>
+
+    <style>
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: red;
+
+            position: relative;
+
+            animation: move 4s infinite;
+        }
+
+        @keyframes move {
+
+            0% {
+                left: 0px;
+                background-color: red;
+            }
+
+            25% {
+                left: 100px;
+                background-color: blue;
+            }
+
+            50% {
+                left: 200px;
+                background-color: green;
+            }
+
+            75% {
+                left: 100px;
+                background-color: orange;
+            }
+
+            100% {
+                left: 0px;
+                background-color: red;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Keyframe Animation</h1>
+
+    <div class="box"></div>
+
+</body>
+</html>
