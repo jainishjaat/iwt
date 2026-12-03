@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pseudo Classes and Elements</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+        }
+
+        button:hover {
+            background-color: blue;
+            color: white;
+        }
+
+        input:focus {
+            background-color: lightyellow;
+        }
+
+        li:first-child {
+            color: red;
+        }
+
+        h2::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        h2::after {
+            content: " ★";
+            color: orange;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Pseudo Classes</h1>
+
+    <h2>Welcome</h2>
+
+    <button>Click Me</button>
+
+    <br><br>
+
+    <input type="text" placeholder="Enter your name">
+
+    <h3>My Subjects</h3>
+
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+
+</body>
+</html>
