@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Popup</title>
+</head>
+<body>
+
+    <h1>JavaScript Popup Boxes</h1>
+
+    <button onclick="showAlert()">Alert</button>
+    <button onclick="showConfirm()">Confirm</button>
+    <button onclick="showPrompt()">Prompt</button>
+
+    <script>
+        function showAlert() {
+            alert("Welcome to JavaScript!");
+        }
+
+        function showConfirm() {
+            let result = confirm("Do you want to continue?");
+            alert(result);
+        }
+
+        function showPrompt() {
+            let name = prompt("Enter your name:");
+            alert("Welcome " + name);
+        }
+    </script>
+
+</body>
+</html>
