@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Pseudo Classes and Elements</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            padding: 30px;
+            background-color: lightgray;
+        }
+
+        h1 {
+            text-align: center;
+            color: blue;
+        }
+
+        /* Hover Pseudo-class */
+
+        button:hover {
+            background-color: green;
+            color: white;
+        }
+
+        /* Focus Pseudo-class */
+
+        input:focus {
+            background-color: lightyellow;
+            border: 2px solid blue;
+            outline: none;
+        }
+
+        /* Active Pseudo-class */
+
+        button:active {
+            transform: scale(0.9);
+        }
+
+        /* First Child */
+
+        li:first-child {
+            color: red;
+        }
+
+        /* Last Child */
+
+        li:last-child {
+            color: green;
+        }
+
+        /* Before Pseudo-element */
+
+        h2::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* After Pseudo-element */
+
+        h2::after {
+            content: " ★";
+            color: orange;
+        }
+
+        /* First Letter */
+
+        p::first-letter {
+            font-size: 30px;
+            color: red;
+        }
+
+        /* First Line */
+
+        .text::first-line {
+            font-weight: bold;
+            color: blue;
+        }
+
+        /* Selection */
+
+        p::selection {
+            background-color: yellow;
+            color: black;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>CSS Pseudo Classes and Elements</h1>
+
+    <h2>Hover Effect</h2>
+
+    <button>Click Me</button>
+
+    <h2>Focus Effect</h2>
+
+    <input type="text" placeholder="Enter your name">
+
+    <h2>List Example</h2>
+
+    <ul>
+
+        <li>HTML</li>
+
+        <li>CSS</li>
+
+        <li>JavaScript</li>
+
+    </ul>
+
+    <h2>First Letter and First Line</h2>
+
+    <p class="text">
+        CSS is used to design attractive websites.
+        It helps in styling HTML elements.
+    </p>
+
+</body>
+
+</html>
